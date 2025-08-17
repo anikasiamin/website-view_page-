@@ -1,0 +1,125 @@
+/* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fff;
+  color: #333;
+}
+
+/* main section */
+.main {
+  height: 15vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 20px;
+  background-color: #f8f8f8;
+}
+
+.main-content {
+  text-align: center;
+}
+
+.main-content h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #222;
+}
+
+.main-content h1::after {
+  content: '';
+  display: block;
+  width: 90px;
+  height: 2px;
+  background-color: #3ce7d9;
+  margin: 8px auto 0;
+  border-radius: 2px;
+}
+
+/* Gallery Section */
+.photo-gallery {
+  padding: 40px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.photo-gallery h2 {
+  font-size: 2rem;
+  margin-top: 30px;
+  color: #222;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  justify-items: center;
+}
+
+/* Product Card */
+.product-card {
+  background-color: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  width: 180px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+  text-align: center;
+}
+
+.product-card:hover {
+  transform: scale(1.03);
+}
+
+.product-card img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.product-card h3 {
+  font-size: 1rem;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.price {
+  font-weight: bold;
+  color: #3ce7d9;
+  margin-bottom: 5px;
+}
+
+.stars {
+  color: #ffc107;
+  font-size: 1rem;
+}
+
+/* Layout adapts nicely to different screen sizes */
+@media (max-width: 1024px) {
+  .gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .product-card {
+    width: 90%;
+  }
+}
